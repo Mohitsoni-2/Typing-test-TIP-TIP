@@ -1,0 +1,69 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html,body{
+    height: 100vh;
+    width: 100vw;
+}
+body{
+    background-color: #323437;
+    color:rgb(128, 126, 126);
+}
+#data{
+    
+    height: 20%;
+    /* border: 2px solid white; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#wpmShow,#acc{
+    margin: 5%;
+    font-size: 3rem;
+    
+}
+p{
+    color: yellow;
+}
+#testDetails{
+    height: 35%;
+    /* border: 2px solid white; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+#testType,#row , #time, #char{
+    margin-right: 4%;
+    font-size: 2rem;
+    width: 40vw;
+    /* border: 2px solid white; */
+    text-align: center;
+    
+
+}
+#char{
+    position: relative;
+    cursor:pointer;
+}
+#hidden{
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.5rem;
+    background-color: aliceblue;
+    border-radius: 20%;
+    transition: opacity 0.3s ease;
+}
+
+#char:hover #hidden{
+    visibility: visible;
+    opacity: 1;
+    
+}
